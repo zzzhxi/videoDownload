@@ -1,6 +1,6 @@
 # StreamHarbor Windows 桌面端
 
-Windows x64 中文网页视频下载工具，当前版本 1.0.1。本说明于 2026-10-11 按源码、发布包与已保存验收报告核对。以下开发命令均在 windows/ 运行；其他端见 [浏览器扩展](../extension/README.md)、[iPhone 原型](../ios/README.md)。
+Windows x64 中文网页视频下载工具，当前版本 1.0.1。本说明于 2026-10-11 按源码、发布包与已保存验收报告核对，下载入口于 2026-12-04 更新。以下开发命令均在 windows/ 运行；其他端见 [浏览器扩展](../extension/README.md)、[iPhone 原型](../ios/README.md)。
 
 1.0.1 已修复多窗口媒体归属、重新下载取消竞态、HLS 重定向、YouTube 清晰度、Bilibili 分 P、抖音备用解析及搜索状态问题。Bilibili 多段 `durl` 目前明确拒绝，不会只保存首段并显示完成；YouTube 指定清晰度不再静默降级。本次安装包和便携版包含这些修复。
 
@@ -8,9 +8,9 @@ Windows x64 中文网页视频下载工具，当前版本 1.0.1。本说明于 2
 
 | 文件 | 用途 |
 | --- | --- |
-| [StreamHarbor Setup 1.0.1.exe](<release/1.0.1/StreamHarbor Setup 1.0.1.exe>) | 安装包 |
-| [StreamHarbor 1.0.1.exe](<release/1.0.1/StreamHarbor 1.0.1.exe>) | 便携版 |
-| [SHA256SUMS.txt](release/1.0.1/SHA256SUMS.txt) | 本地文件校验值 |
+| [StreamHarbor.Setup.1.0.1.exe](https://github.com/zzzhxi/videoDownload/releases/download/v1.0.0/StreamHarbor.Setup.1.0.1.exe) | 安装包 |
+| [StreamHarbor.1.0.1.exe](https://github.com/zzzhxi/videoDownload/releases/download/v1.0.0/StreamHarbor.1.0.1.exe) | 便携版 |
+| [SHA256SUMS.txt](https://github.com/zzzhxi/videoDownload/releases/download/v1.0.0/StreamHarbor-Windows-1.0.1-SHA256SUMS.txt) | 构建物校验值 |
 
 旧版安装包、便携版及相关发布目录已清理；历史验收记录保留。当前包的验证范围见 [VALIDATION.md](VALIDATION.md)。
 

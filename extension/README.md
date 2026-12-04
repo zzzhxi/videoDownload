@@ -2,11 +2,11 @@
 
 当前版本 1.0.7，基于 Manifest V3。通过网络请求、DOM 视频元素及播放器配置捕获网页媒体，在后台文档中下载；无需安装本地 FFmpeg。工具栏与管理页使用蜘蛛网视频图标。
 
-本说明于 2026-10-09 核对。当前使用方式以本文为准；各版本的历史行为和验收证据见 [VALIDATION.md](VALIDATION.md)。
+本说明于 2026-10-09 核对，下载入口于 2026-12-04 更新。当前使用方式以本文为准；各版本的历史行为和验收证据见 [VALIDATION.md](VALIDATION.md)。
 
 ## 安装与更新
 
-可直接使用 [dist/](dist/)，或解压仓库根目录的 [StreamHarbor-extension-1.0.7-spiderweb.zip](../artifacts/StreamHarbor-extension-1.0.7-spiderweb.zip)。ZIP 根目录含 manifest.json，不能直接作为已解压扩展加载。
+可从 [GitHub Release v1.0.0](https://github.com/zzzhxi/videoDownload/releases/tag/v1.0.0) 下载 `StreamHarbor-extension-1.0.7-spiderweb.zip`，解压后加载；也可直接使用源码构建生成的 [dist/](dist/)。ZIP 根目录含 manifest.json，不能直接作为已解压扩展加载。
 
 1. Chrome 打开 chrome://extensions/；Edge 打开 edge://extensions/。
 2. 开启“开发者模式”，点击“加载已解压的扩展程序”，选择直接包含 manifest.json 的目录。

@@ -1,12 +1,12 @@
 # StreamHarbor — 通用视频下载工作台
 
-本仓库分别维护浏览器扩展、Windows 桌面端和 iOS 原型。说明于 2026-10-09 按本地源码、构建配置、发布文件和已保存验收报告核对；Windows 下载入口于 2026-10-11 更新为 1.0.1。
+本仓库分别维护浏览器扩展、Windows 桌面端和 iOS 原型。说明于 2026-10-09 按本地源码、构建配置、发布文件和已保存验收报告核对；Windows 下载入口于 2026-10-11 更新为 1.0.1，三端下载入口于 2026-12-04 统一指向 GitHub Release。
 
-| 端 | 当前版本 | 使用说明 | 当前本地产物 |
+| 端 | 当前版本 | 使用说明 | 构建物下载 |
 | --- | --- | --- | --- |
-| 浏览器扩展 | 1.0.7，Manifest V3 | [extension/README.md](extension/README.md) | [extension/dist/](extension/dist/)；[蜘蛛网图标 ZIP](artifacts/StreamHarbor-extension-1.0.7-spiderweb.zip) |
-| Windows x64 | 1.0.1 | [windows/README.md](windows/README.md) | [安装包](<windows/release/1.0.1/StreamHarbor Setup 1.0.1.exe>)、[便携版](<windows/release/1.0.1/StreamHarbor 1.0.1.exe>) |
-| iOS 17+ | 1.0.0（构建号 11） | [ios/README.md](ios/README.md) | [未签名 IPA](ios/release/spiderweb-20261008/StreamHarbor-iOS-unsigned.ipa)，需自行签名侧载 |
+| 浏览器扩展 | 1.0.7，Manifest V3 | [extension/README.md](extension/README.md) | [GitHub Release](https://github.com/zzzhxi/videoDownload/releases/tag/v1.0.0) 中的扩展 ZIP |
+| Windows x64 | 1.0.1 | [windows/README.md](windows/README.md) | [GitHub Release](https://github.com/zzzhxi/videoDownload/releases/tag/v1.0.0) 中的安装包与便携版 |
+| iOS 17+ | 1.0.0（构建号 11） | [ios/README.md](ios/README.md) | [GitHub Release](https://github.com/zzzhxi/videoDownload/releases/tag/v1.0.0) 中的未签名 IPA，需自行签名侧载 |
 
 三端都可尝试网页媒体识别与 MP4/HLS 下载，但能力不同：扩展在浏览器中保存 MP4/WebM 或拼接 TS；Windows 和 iOS 可无损封装 MP4/MKV 或转码 H.264/AAC。扩展以首尾播放页链接生成批量队列；Windows 提供站点搜索、剧集选择与批量队列；iOS 保持单链接原型界面。三端使用同一蜘蛛网视频图标。
 
